@@ -1,17 +1,18 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+De belangrijkste plaatsen in de wereld van Harry Potter.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Zweinstein
 
-## VUL AAN
+Zweinstein is een magische school voor heksen en tovenaars.
+Harry, Ron en Hermelien studeren hier en beleven veel avonturen.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Wegisweg
 
-## VUL AAN
+Wegisweg is een bekende winkelstraat in de magische wereld.
+Tovenaars kopen hier boeken, toverstokken en andere magische spullen.
 
-VUL AAN
+## Het Verboden Bos
 
-## VUL AAN
-
-VUL AAN
+Het Verboden Bos ligt naast de school Zweinstein.
+Er leven veel bijzondere en gevaarlijke magische wezens.
