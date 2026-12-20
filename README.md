@@ -27,6 +27,6 @@ Een ingevulde wiki over Harry Potter zou beginnen met een inleiding als deze:
 
 > # De Wereld van Harry Potter
 >
-> Deze wiki verzamelt de personages en locaties uit de boekenreeks van J.K. Rowling. Het verhaal speelt zich af in een verborgen magische wereld die naast de gewone wereld bestaat, met Zweinsteins Hogeschool voor Hekserij en Hocus-Pocus als middelpunt. De reeks volgt Harry Potter van zijn elfde tot zijn zeventiende, en draait rond zijn confrontatie met Voldemort.
+> Welkom in de magische wereld van Harry Potter.Harry Potter is een bekende boekenreeks van J.K. Rowling.Het verhaal gaat over een jonge tovenaar die Harry heet. Hij gaat naar de magische school Zweinstein.Daar leert hij magie en maakt hij nieuwe vrienden.Zijn beste vrienden zijn Ron Wemel en Hermelien Griffel.Samen beleven ze veel spannende avonturen.Ze proberen ook de slechte tovenaar Voldemort te verslaan.In deze wiki vind je informatie over personages en locaties.
 
 Kies gerust hetzelfde universum als een klasgenoot: enkel identieke teksten zijn een probleem.

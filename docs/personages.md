@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
+De belangrijkste personages uit de wereld van Harry Potter.
 
 | Naam | Rol | Eerste verschijning | Status |
 |---|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
+| Harry Potter | Hoofdpersoon | Harry Potter en de Steen der Wijzen | Levend |
+| Hermelien Griffel | Harry's vriendin | Harry Potter en de Steen der Wijzen | Levend |
+| Ron Wemel | Harry's beste vriend | Harry Potter en de Steen der Wijzen | Levend |
+| Albus Perkamentus | Directeur van Zweinstein | Harry Potter en de Steen der Wijzen | Overleden |
+| Voldemort | Belangrijkste vijand | Harry Potter en de Steen der Wijzen | Overleden |
